@@ -1,5 +1,4 @@
 
-// PawPal - Beginner JavaScript
 
 let page = document.body.dataset.page;
 let pets = JSON.parse(localStorage.getItem("pets")) || [];
